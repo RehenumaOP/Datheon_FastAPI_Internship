@@ -4,7 +4,7 @@ A small, async REST API for managing a book collection, built with **FastAPI** a
 
 I built this as **Task 1** of the Datheon Python + FastAPI Backend Development Internship. The goal was simple: write a clean CRUD API where bad input is rejected automatically and the documentation writes itself.
 
-![Swagger UI overview](screenshots/01-swagger-overview.png)
+![Swagger UI overview](https://github.com/RehenumaOP/Datheon_FastAPI_Internship/blob/main/task1_bookstore_api/screenshots/01-swagger-overview.png.png)
 
 ---
 
@@ -207,5 +207,5 @@ This project grows with the rest of the internship:
 
 **Rehenuma** is an 8th-semester CSE student at Premier University, Chattogram, and a full-stack developer working with React, TypeScript, and FastAPI. I am preparing for entry-level software development roles.
 
-- GitHub: [@your-username](https://github.com/RehenumaOP)
-- LinkedIn: [Your Name](https://www.linkedin.com/in/rehenumatarintuhi/)
+- GitHub: [@your-username](https://github.com/your-username)
+- LinkedIn: [Your Name](https://www.linkedin.com/in/your-profile)
