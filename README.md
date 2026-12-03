@@ -133,11 +133,9 @@ Every endpoint tested in Swagger UI with real data.
 
 | Delete a book (204) | Book not found (404) |
 |---|---|
-| ![Delete](screenshots/07-delete-204.png) | ![Not found](screenshots/06-404.png) |
+| ![Delete](https://github.com/RehenumaOP/Datheon_FastAPI_Internship/blob/main/task1_bookstore_api/screenshots/06-delete-204.png.png) | ![Not found](https://github.com/RehenumaOP/Datheon_FastAPI_Internship/blob/main/task1_bookstore_api/screenshots/07-404.png.png) |
 
-| Invalid data (422) | Validation rules in the schema |
-|---|---|
-| ![Validation error](screenshots/09-422.png) | ![Schemas](screenshots/10-schemas.png) |
+
 
 ---
 
@@ -155,7 +153,7 @@ Five automated tests cover the behavior that matters most:
 - `404` for a missing book
 - `422` for invalid data
 
-![All tests passing](screenshots/08-pytest-passing.png)
+![All tests passing](https://github.com/RehenumaOP/Datheon_FastAPI_Internship/blob/main/task1_bookstore_api/screenshots/08-pytest-passing.png.png)
 
 ---
 
