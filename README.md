@@ -205,5 +205,5 @@ This project grows with the rest of the internship:
 
 **Rehenuma** is an 8th-semester CSE student at Premier University, Chattogram, and a full-stack developer working with React, TypeScript, and FastAPI. I am preparing for entry-level software development roles.
 
-- GitHub: [@yRehenumaOP](https://github.com/RehenumaOP)
-- LinkedIn: [RehenumaTarinTuhi](https://www.linkedin.com/in/rehenumatarintuhi/)
+- GitHub: [@RehenumaOP](https://github.com/RehenumaOP)
+- LinkedIn: [Rehenuma Tarin Tuhi](https://www.linkedin.com/in/rehenumatarintuhi/)
