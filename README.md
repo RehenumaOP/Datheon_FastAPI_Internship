@@ -123,7 +123,7 @@ Every endpoint tested in Swagger UI with real data.
 
 | Create a book (201) | Filter by author |
 |---|---|
-| ![Create](screenshots/02-post-201.png) | ![Filter](screenshots/03-filter.png) |
+| ![Create](https://github.com/RehenumaOP/Datheon_FastAPI_Internship/blob/main/task1_bookstore_api/screenshots/02-post-201.png.png) | ![Filter](https://github.com/RehenumaOP/Datheon_FastAPI_Internship/blob/main/task1_bookstore_api/screenshots/03-filter.png.png) |
 
 | Get one book (200) | Update a book (200) |
 |---|---|
