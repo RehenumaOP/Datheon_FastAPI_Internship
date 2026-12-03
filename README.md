@@ -127,7 +127,7 @@ Every endpoint tested in Swagger UI with real data.
 
 | Get one book (200) | Update a book (200) |
 |---|---|
-| ![Get one](screenshots/04-get-one.png) | ![Update](screenshots/05-put-200.png) |
+| ![Get one](https://github.com/RehenumaOP/Datheon_FastAPI_Internship/blob/main/task1_bookstore_api/screenshots/04-get-one.png.png) | ![Update](https://github.com/RehenumaOP/Datheon_FastAPI_Internship/blob/main/task1_bookstore_api/screenshots/05-put-200.png%20(update).png) |
 
 ### Delete and error handling
 
