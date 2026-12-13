@@ -1,0 +1,9 @@
+fastapi==0.168.0
+uvicorn==0.56.0
+sqlalchemy[asyncio]==2.1.10
+aiosqlite==0.22.1
+pyjwt==2.15.1
+pwdlib[argon2]==0.4.2
+python-multipart==0.0.34
+pytest==9.2.0
+httpx==0.29.0
