@@ -1,0 +1,3 @@
+# Tools for testing. The Docker image does NOT install these.
+-r requirements.txt
+pytest==9.2.0

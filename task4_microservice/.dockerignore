@@ -1,0 +1,11 @@
+# Files Docker should NOT send to the build
+venv/
+.venv/
+__pycache__/
+.pytest_cache/
+*.db
+.git
+.env
+screenshots/
+tools/
+README.md

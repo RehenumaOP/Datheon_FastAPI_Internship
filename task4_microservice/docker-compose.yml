@@ -1,0 +1,19 @@
+services:
+  api:
+    build: .
+    image: bookstore-api:1.0
+    container_name: bookstore-api
+    ports:
+      - "8000:8000"
+    environment:
+      # Values come from your .env file. The text after :- is a development fallback.
+      SECRET_KEY: ${SECRET_KEY:-dev-only-secret-key-change-me-0123456789}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-admin12345}
+      WEBHOOK_URL: ${WEBHOOK_URL:-}
+      NOTIFY_DELAY_SECONDS: ${NOTIFY_DELAY_SECONDS:-2}
+    volumes:
+      - bookstore-data:/data     # the database survives "docker compose down"
+    restart: unless-stopped
+
+volumes:
+  bookstore-data:
