@@ -277,19 +277,19 @@ done
 
 | Background job: fast response and notifications | Rate limit: `429` |
 |---|---|
-| ![Notifications](screenshots/02-background-notifications.png) | ![429](screenshots/03-rate-limit-429.png) |
+| ![Notifications](screenshots/02-background-notifications.jpeg) | ![429](screenshots/03-rate-limit-429.jpeg) |
 
 | Webhook received | Docker build |
 |---|---|
-| ![Webhook](screenshots/04-webhook-received.png) | ![Build](screenshots/05-docker-build.png) |
+| ![Webhook](screenshots/04-webhook-received.jpeg) | ![Build](screenshots/05-docker-build.jpeg) |
 
 | Container is healthy | Data survives a new container |
 |---|---|
-| ![Healthy](screenshots/06-docker-ps-healthy.png) | ![Persistence](screenshots/07-persistence-new-container.png) |
+| ![Healthy](screenshots/06-docker-ps-healthy.jpeg) | ![Persistence](screenshots/07-persistence-new-container.jpeg) |
 
 | Runs as a non-root user | All tests pass |
 |---|---|
-| ![Non-root](screenshots/08-non-root-user.png) | ![Tests](screenshots/09-pytest-passing.png) |
+| ![Non-root](screenshots/08-non-root-user.jpeg) | ![Tests](screenshots/09-pytest-passing.png) |
 
 | Screenshot | What it proves |
 |---|---|
